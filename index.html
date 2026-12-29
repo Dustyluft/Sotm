@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SOTM — File Hub</title>
+<style>
+:root{color-scheme:light;--blue:#0b57d0;--ink:#202124;--muted:#5f6368;--line:#e0e3e7;--bg:#f8fafd}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);font:15px/1.5 Arial,Helvetica,sans-serif;color:var(--ink)}
+header{height:72px;display:flex;align-items:center;gap:14px;padding:0 28px;background:#fff;border-bottom:1px solid var(--line)}
+.logo{width:36px;height:36px;border-radius:11px;background:#e8f0fe;color:var(--blue);display:grid;place-items:center;font-size:21px;font-weight:700}
+.brand{font-size:20px;font-weight:600}.sub{color:var(--muted);font-size:13px;margin-left:auto}
+main{max-width:900px;margin:56px auto;padding:0 22px}.welcome{background:#fff;border:1px solid var(--line);border-radius:22px;padding:34px;box-shadow:0 2px 8px #2021240a}
+h1{font-size:28px;margin:0 0 8px}.lead{color:var(--muted);margin:0 0 26px}
+.notice{display:flex;gap:14px;align-items:flex-start;background:#f1f6ff;border:1px solid #d6e4ff;border-radius:14px;padding:18px}
+.notice strong{display:block;margin-bottom:4px}.notice p{margin:0;color:#46556b}
+.file{margin-top:22px;border:1px solid var(--line);border-radius:14px;background:#fff;padding:18px;display:flex;align-items:center;gap:14px}
+.fileicon{width:42px;height:48px;border-radius:8px;background:#f1f3f4;display:grid;place-items:center;font-size:21px}
+.file strong{display:block}.file small{color:var(--muted)}
+footer{text-align:center;color:var(--muted);font-size:12px;margin:24px 0}
+@media(max-width:600px){header{padding:0 16px}.sub{display:none}main{margin:28px auto}.welcome{padding:22px}h1{font-size:23px}}
+</style>
+</head>
+<body>
+<header><div class="logo">S</div><div class="brand">SOTM File Hub</div><div class="sub">A simple file information page</div></header>
+<main>
+<section class="welcome">
+<h1>Welcome to SOTM File Hub</h1>
+<p class="lead">A clean place for project information and trusted download guidance.</p>
+<div class="notice"><div aria-hidden="true">ⓘ</div><div><strong>Files are not hosted on this website</strong><p>This GitHub Pages site cannot mirror or deliver modified game packages. If a download service is unavailable in your region, this page cannot make that service accessible. Please use the game's official store or publisher-authorized source for a legitimate copy.</p></div></div>
+<div class="file"><div class="fileicon" aria-hidden="true">📁</div><div><strong>Official game files</strong><small>Use an authorized source for downloads and updates.</small></div></div>
+</section>
+<footer>Hosted with GitHub Pages · No game files are stored on this site</footer>
+</main>
+</body>
+</html>
